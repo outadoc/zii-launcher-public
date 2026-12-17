@@ -10,6 +10,8 @@ If your TV remote has a gyroscope, Zii Launcher will emulate a Wiimote, and you 
   <a href="docs/demo.mp4">
     <img src="docs/demo.gif" alt="Zii Launcher on a device: the health and safety screen, then the channel grid and a channel preview" width="800">
   </a>
+  <br>
+  <a href="docs/demo.mp4">▶ Watch it with sound</a>
 </p>
 
 ## Download
