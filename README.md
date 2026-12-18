@@ -35,10 +35,18 @@ Some TVs, like Google TV devices, still open their own home screen when Home is 
 the same settings page lets you turn on Zii Launcher's accessibility service. Android shows a
 warning when you do, but the service only takes over the Home button.
 
-## Disclaimer
+## AI Disclosure
+
+I've built a big part of Zii Launcher by hand initially, but have used LLM assistance to get it to a usable product. A lot of architecture work and manual iteration by a human still went into this project. AI was not used to generate graphical or audio assets other than for the vectorization of the original bitmaps.
+
+I've put a lot of love into making it a really accurate recreation of the original Wii menu, and I hope you'll love using it as well.
+
+## Credits
 
 Zii Launcher is an unofficial fan project, not affiliated with or endorsed by Nintendo.
 
-The Wii System Menu's design, sounds and music are © Nintendo, and its system font is © Fontworks Inc.
-
 The pointers are "[Vector Wii Pointers](https://primmr.dev/projects/wii-pointer-cursors/)", by PrimmR.
+
+The Wii System Menu's design, sounds and music are © Nintendo.
+
+The system font is © Fontworks Inc.
